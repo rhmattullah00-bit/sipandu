@@ -1,0 +1,127 @@
+{
+  "Sheet1": [
+    {
+      "__EMPTY": "                               Desa : Singa Gembara"
+    },
+    {
+      "__EMPTY": "No",
+      "__EMPTY_1": "Nama Pos Kamling",
+      "__EMPTY_2": "Alamat ",
+      "__EMPTY_3": "Kecamatan",
+      "Database Poskamling Kecamatan Sangatta Utara": "Desa/Kelurahan",
+      "__EMPTY_4": "RT",
+      "__EMPTY_5": "Penanggung Jawab",
+      "__EMPTY_6": "Kontak Person",
+      "__EMPTY_7": "Keterangan",
+      "__EMPTY_8": "Kondisi"
+    },
+    {
+      "__EMPTY": 1,
+      "__EMPTY_1": "Pos Kamling RT. 01",
+      "__EMPTY_2": "Jl. Dayung 1",
+      "__EMPTY_3": "Kec. Sangatta Utara",
+      "Database Poskamling Kecamatan Sangatta Utara": "Desa Singa Gembara",
+      "__EMPTY_4": "01",
+      "__EMPTY_5": "Iriyana",
+      "__EMPTY_6": "082293606087",
+      "__EMPTY_7": "Tidak Aktif",
+      "__EMPTY_8": "Baik"
+    },
+    {
+      "__EMPTY": 2,
+      "__EMPTY_1": "Pos Kamling RT. 03",
+      "__EMPTY_2": "Jl. Dayung 2A",
+      "__EMPTY_3": "Kec. Sangatta Utara",
+      "Database Poskamling Kecamatan Sangatta Utara": "Desa Singa Gembara",
+      "__EMPTY_4": "03",
+      "__EMPTY_5": "Abu Talib",
+      "__EMPTY_6": "081350817666",
+      "__EMPTY_7": "Tidak Aktif",
+      "__EMPTY_8": "Baik"
+    },
+    {
+      "__EMPTY": 3,
+      "__EMPTY_1": "Pos Kamling RT. 06",
+      "__EMPTY_2": "Jl. ST. Hasanuddin",
+      "__EMPTY_3": "Kec. Sangatta Utara",
+      "Database Poskamling Kecamatan Sangatta Utara": "Desa Singa Gembara",
+      "__EMPTY_4": "06",
+      "__EMPTY_5": "Agussalim",
+      "__EMPTY_6": "085250361656",
+      "__EMPTY_7": "Tidak Aktif",
+      "__EMPTY_8": "Baik"
+    },
+    {
+      "__EMPTY": 4,
+      "__EMPTY_1": "Pos Kamling RT. 11",
+      "__EMPTY_2": "Jl. Tongkonan Rannu ujung",
+      "__EMPTY_3": "Kec. Sangatta Utara",
+      "Database Poskamling Kecamatan Sangatta Utara": "Desa Singa Gembara",
+      "__EMPTY_4": 11,
+      "__EMPTY_5": "Najmawati",
+      "__EMPTY_6": "082192232007",
+      "__EMPTY_7": "Tidak Aktif",
+      "__EMPTY_8": "Baik"
+    },
+    {
+      "__EMPTY": 5,
+      "__EMPTY_1": "Pos Kamling RT. 14",
+      "__EMPTY_2": "Gg. Anggur",
+      "__EMPTY_3": "Kec. Sangatta Utara",
+      "Database Poskamling Kecamatan Sangatta Utara": "Desa Singa Gembara",
+      "__EMPTY_4": 14,
+      "__EMPTY_5": "Daniel",
+      "__EMPTY_6": "081348157600",
+      "__EMPTY_7": "Tidak Aktif",
+      "__EMPTY_8": "Rusak"
+    },
+    {
+      "__EMPTY": 6,
+      "__EMPTY_1": "Pos Kamling RT. 18",
+      "__EMPTY_2": "Gg. Merpati Poros",
+      "__EMPTY_3": "Kec. Sangatta Utara",
+      "Database Poskamling Kecamatan Sangatta Utara": "Desa Singa Gembara",
+      "__EMPTY_4": 18,
+      "__EMPTY_5": "Jhon",
+      "__EMPTY_6": "08115412554",
+      "__EMPTY_7": "Tidak Aktif",
+      "__EMPTY_8": "Baik"
+    },
+    {
+      "__EMPTY": 7,
+      "__EMPTY_1": "Pos Kamling RT. 26",
+      "__EMPTY_2": "Gg. Belibis 2",
+      "__EMPTY_3": "Kec. Sangatta Utara",
+      "Database Poskamling Kecamatan Sangatta Utara": "Desa Singa Gembara",
+      "__EMPTY_4": 26,
+      "__EMPTY_5": "Muslah Rampean",
+      "__EMPTY_6": "081254552175",
+      "__EMPTY_7": "Tidak Aktif",
+      "__EMPTY_8": "Rusak"
+    },
+    {
+      "__EMPTY": 8,
+      "__EMPTY_1": "Pos Kamling RT. 26",
+      "__EMPTY_2": "Gg. Belibis 3",
+      "__EMPTY_3": "Kec. Sangatta Utara",
+      "Database Poskamling Kecamatan Sangatta Utara": "Desa Singa Gembara",
+      "__EMPTY_4": 26,
+      "__EMPTY_5": "Muslah Rampean",
+      "__EMPTY_6": "081254552175",
+      "__EMPTY_7": "Tidak Aktif",
+      "__EMPTY_8": "Rusak"
+    },
+    {
+      "__EMPTY": 9,
+      "__EMPTY_1": "Pos Kamling RT. 36",
+      "__EMPTY_2": "Jl. Cendana Biru",
+      "__EMPTY_3": "Kec. Sangatta Utara",
+      "Database Poskamling Kecamatan Sangatta Utara": "Desa Singa Gembara",
+      "__EMPTY_4": 36,
+      "__EMPTY_5": "Marthen",
+      "__EMPTY_6": "081350634387",
+      "__EMPTY_7": "Tidak Aktif",
+      "__EMPTY_8": "Rusak"
+    }
+  ]
+}

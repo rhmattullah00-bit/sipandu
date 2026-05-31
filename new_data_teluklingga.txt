@@ -1,0 +1,23 @@
+          tableData={[
+            { id: '1', name: 'Pos Kamling RT. 04', area: 'RT. 04', pj: 'Frans Wakar', status: 'Aktif', phone: '085392106295' },
+            { id: '2', name: 'Pos Kamling RT. 04', area: 'RT. 04', pj: 'Frans Wakar', status: 'Aktif', phone: '085392106295' },
+            { id: '3', name: 'Pos Kamling RT. 09', area: 'RT. 09', pj: 'Blasius ', status: 'Tidak Aktif', phone: '08135038004' },
+            { id: '4', name: 'Pos Kamling RT. 12', area: 'RT. 12', pj: 'Mansyur', status: 'Aktif', phone: '082156372838' },
+            { id: '5', name: 'Pos Kamling RT. 13', area: 'RT. 13', pj: 'Landri', status: 'Aktif', phone: '08125368232' },
+            { id: '6', name: 'Pos Kamling RT. 15', area: 'RT. 15', pj: '-', status: 'Tidak Aktif' },
+            { id: '7', name: 'Pos Kamling RT. 18', area: 'RT. 18', pj: '-', status: 'Tidak Aktif' },
+            { id: '8', name: 'Pos Kamling RT. 19', area: 'RT. 19', pj: 'Nurkholis', status: 'Aktif', phone: '081346216542' },
+            { id: '9', name: 'Pos Kamling RT. 22', area: 'RT. 22', pj: 'Sunarmi', status: 'Tidak Aktif', phone: '085250108339' },
+            { id: '10', name: 'Pos Kamling RT. 24', area: 'RT. 24', pj: 'Achmad Jayadi', status: 'Tidak Aktif', phone: '08125823116' },
+            { id: '11', name: 'Pos Kamling RT. 28', area: 'RT. 28', pj: 'Imam', status: 'Aktif', phone: '08125380984' },
+            { id: '12', name: 'Pos Kamling RT. 34', area: 'RT. 34', pj: 'Suwarno', status: 'Aktif', phone: '085250412904' },
+            { id: '13', name: 'Pos Kamling RT. 34', area: 'RT. 34', pj: 'Suwarno', status: 'Aktif', phone: '085250412905' },
+            { id: '14', name: 'Pos Kamling RT. 34', area: 'RT. 34', pj: 'Suwarno', status: 'Aktif', phone: '085250412906' },
+            { id: '15', name: 'Pos Kamling RT. 37', area: 'RT. 37', pj: 'Hanung', status: 'Tidak Aktif', phone: '0811593880' },
+            { id: '16', name: 'Pos Kamling RT. 44', area: 'RT. 44', pj: 'M. Yani', status: 'Tidak Aktif', phone: '085282771597' },
+            { id: '17', name: 'Pos Kamling RT. 48', area: 'RT. 48', pj: 'Nur Aliansyah', status: 'Aktif', phone: '082119670651' },
+            { id: '18', name: 'Pos Kamling RT. 53', area: 'RT. 53', pj: 'Sahrul', status: 'Aktif', phone: '081254849345' },
+            { id: '19', name: 'Pos Kamling RT. 53', area: 'RT. 53', pj: 'Sahrul', status: 'Aktif', phone: '081254849345' },
+            { id: '20', name: 'Pos Kamling RT. 54', area: 'RT. 54', pj: 'Mardiono', status: 'Tidak Aktif', phone: '082148624236' },
+            { id: '21', name: 'Pos Kamling RT. 55', area: 'RT. 55', pj: 'Deni Setiawan', status: 'Tidak Aktif', phone: '082158102722' }
+          ]}
